@@ -1,0 +1,35 @@
+{
+  "name": "@editsvgcode/frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "check": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@mantine/core": "^9.0.2",
+    "@mantine/hooks": "^9.0.2",
+    "@mantine/notifications": "^9.5.1",
+    "@monaco-editor/react": "^4.7.0",
+    "@tabler/icons-react": "^3.46.0",
+    "allotment": "^1.20.5",
+    "dompurify": "^3.4.13",
+    "monaco-editor": "0.55.1",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "xml-formatter": "^3.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "@vitejs/plugin-react": "^5.1.0",
+    "jsdom": "^26.1.0",
+    "sharp": "^0.35.3",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.0",
+    "vitest": "^4.1.0"
+  }
+}
