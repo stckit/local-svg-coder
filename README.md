@@ -87,7 +87,6 @@ AI 看图临摹需要在模型设置中勾选 **支持图像输入**，然后在
 | `部署-Mac.command`、`启动-Mac.command` | macOS 部署与启动入口 |
 | `部署-Windows.bat`、`启动-Windows.bat` | Windows 部署与启动入口 |
 | `backend/test/` | 本地 API 集成测试 |
-| `tools/convert-schema/` | 上游保留的 SVG 补全数据转换器，需要独立准备 XSD 和 .NET |
 
 `npm run check` 检查前端类型，`npm test` 运行前后端测试。
 
